@@ -1,4 +1,9 @@
-Guðmundur Natan Harðarson, Kristberg og Jón Ólafur
+Guðmundur Natan Harðarson, Kristberg Rúnar Pálsson og Jón Ólafur Magnússon
 
-The adventure of Maxwell
-leikjaforritun Document
+Ævintýri Maxwell
+leikjaforritun skýrsla
+________________________________________
+FORR3FL
+Haustönn 2020
+Tækniskólinn
+
