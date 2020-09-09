@@ -19,7 +19,7 @@ ________________________________________
 
 
 
-Game Design
+Leikjahönunn
 ________________________________________
 Lýsing
 	Sagan um mann sem heitir Maxwell sem er að bjarga prinssesu. Það eru 3 levels og hann lender í allskonar æventýrum gegnum borðinn. Hann notar sverð til að berjast gegn óvinum.
