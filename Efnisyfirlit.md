@@ -1,9 +1,9 @@
 ## Efnisyfirlit
 1. Efnisyfirlit
-2. Leikjahönunn
-3. Tæknilegt
-4. hönunn borða
-5. þróun
-6. Grafík
-7. hljóð og tónlist
-8. Áætlun
+2. Grafík
+3. Hljóð og Tónlist
+4. Hönnuna borða
+5. Leikja Skýrsla
+6. Tæknilegt
+7. Áætlun
+8. Þróun
