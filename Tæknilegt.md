@@ -1,4 +1,4 @@
-Tæknilegt
+Tæknilegt:
 Skjáir
 1.Fps
 2.Leikur
