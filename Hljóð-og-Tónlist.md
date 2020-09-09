@@ -2,7 +2,7 @@
 
 ***
 ### Tónlist
-> við munum reyna að settja tónlist í borðinn eftir því hvað playerinn er að gera t.d.s bardaa tónlist eða þegar þú ert að leyta að hlutum
+> Við munum reyna að setja tónlist í borðinn eftir því hvað spilarinn er að gera t.d bardaga tónlist eða þegar þú ert að leyta að hlutum
 
 ### Hljóð
-> það verður hl´joð fyrir playerinn þegar hann labbar, hoppar og fer að berjast
+> það verður hljóð fyrir spilarann þegar hann labbar, hoppar og fer að berjast
