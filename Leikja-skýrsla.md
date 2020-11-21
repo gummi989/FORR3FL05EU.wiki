@@ -24,12 +24,12 @@ ________________________________________
 ## Leikjahönnun
 ________________________________________
 ### Lýsing
-	 Sagan er um mann sem heitir Maxwell sem er að safna peningumog hittir vonda  karla á leið Það eru 3 levels. Maxwell lendir í allskonar ævintýrum gegnum borðin.
+	 Sagan er um mann sem heitir Maxwell sem er að safna peningumog hittir vonda  karla á leið Það er 1 level. Maxwell lendir í allskonar ævintýrum gegnum borðin.
 
 ### Spilun
-	 Maxwell notar sverð til þess að berjast gegn óvinum á meðan hann fer í gegnum mis erfiðar þrautir til þess að komast að prinsessunni og bjarga henni.
+	 Maxwell labbar um og safnar peningum og allskonar a meðan hann forðast óvini sem munu drepa hann.
 ### Hugafar
-> Maxwell er reiður, stressaður og ævintýralegur
+> Maxwell er stressaður og ævintýralegur
 	
 
 
