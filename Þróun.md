@@ -1,1 +1,1 @@
-sza
+erum buinn að vinna eitthvað í þessu þegar við finnum tíma allavega einhverjir en sumir eru buniir að gefast upp á leiknum
