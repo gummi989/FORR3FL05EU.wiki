@@ -1,0 +1,1 @@
+Jón Ólafur Magnússon
